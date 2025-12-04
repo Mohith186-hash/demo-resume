@@ -1,0 +1,24 @@
+.text-align{
+    text-align: center;
+}
+.background-color{
+    background-color: rgb(38, 60, 67);
+}
+.color{
+    color: white;
+}
+.margin-left{
+    margin-left: auto;
+}
+.margin-right{
+    margin-right:auto
+}
+
+.main-header {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 32px;
+}
+
